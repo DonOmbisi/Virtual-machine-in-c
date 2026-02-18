@@ -1,0 +1,11 @@
+PUSH 7
+CALL double 1
+CALL double 1
+HALT
+
+double:
+STORE 0
+LOAD 0
+LOAD 0
+ADD
+RET
